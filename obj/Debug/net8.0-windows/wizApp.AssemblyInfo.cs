@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("wizApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56a7e3913585a55b64502225704fe009d75eeba4")]
 [assembly: System.Reflection.AssemblyProductAttribute("wizApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("wizApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

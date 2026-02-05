@@ -8,6 +8,7 @@ using System.Text;
 using System.Text.Json;
 using System.Windows;
 using System.Windows.Media;
+using System.Windows.Media.Animation;
 
 namespace WizControl;
 
@@ -34,6 +35,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
             if (_isDarkMode != value)
             {
                 _isDarkMode = value;
+                Log($"IsDarkMode changed to {value}");
                 OnPropertyChanged();
                 ApplyTheme(value);
                 SaveSettings();
@@ -80,6 +82,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
         DataContext = this;
         
         LoadSettings();
+        ApplyTheme(IsDarkMode); // Ensure theme initialization even if value didn't change
 
         Lamps.CollectionChanged += Lamps_CollectionChanged;
 
@@ -113,35 +116,110 @@ public partial class MainWindow : Window, INotifyPropertyChanged
         catch { /* Ignore save errors */ }
     }
 
+    private void Log(string message)
+    {
+        try
+        {
+            File.AppendAllText("theme.log", $"{DateTime.Now:HH:mm:ss} {message}\n");
+        }
+        catch { /* ignore logging errors */ }
+    }
+
+    private bool _themeInitialized;
+
     private void ApplyTheme(bool isDark)
     {
-        void SetColor(string key, string hex)
+        Log($"ApplyTheme called: isDark={isDark}");
+        
+        // On first call, clone all frozen XAML brushes to make them mutable.
+        // After that, we never replace the dictionary entry — we animate in-place.
+        if (!_themeInitialized)
         {
-            var color = (Color)ColorConverter.ConvertFromString(hex);
-            var newBrush = new SolidColorBrush(color);
-            // Replace the resource to ensure DynamicResource picks it up
-            this.Resources[key] = newBrush;
+            string[] keys = [
+                "BgCard",
+                "ControlBg",
+                "TextDark",
+                "TextLight",
+                "WindowBg",
+                "InputBg",
+                "InputBorder",
+                "NavTabForeground",
+                "DangerBg",
+                "DangerBgHover",
+                "DangerText"
+            ];
+            foreach (var key in keys)
+            {
+                if (Resources.Contains(key))
+                {
+                    var resource = Resources[key];
+                    Log($"  Key '{key}': Type={resource?.GetType().Name}, IsFrozen={(resource as SolidColorBrush)?.IsFrozen}");
+                    
+                    if (resource is SolidColorBrush frozen && frozen.IsFrozen)
+                    {
+                        Resources[key] = frozen.Clone();
+                        Log($"    -> Cloned to mutable");
+                    }
+                }
+                else
+                {
+                    Log($"  Key '{key}': NOT FOUND in Resources");
+                }
+            }
+            _themeInitialized = true;
+        }
+
+        void AnimateColor(string key, string hex)
+        {
+            if (Resources.Contains(key) && Resources[key] is SolidColorBrush brush)
+            {
+                var target = (Color)ColorConverter.ConvertFromString(hex);
+                var start = brush.Color;
+                Log($"  Animating '{key}' from {start} to {target}");
+                var anim = new ColorAnimation
+                {
+                    From = start,
+                    To = target,
+                    Duration = TimeSpan.FromMilliseconds(300),
+                    EasingFunction = new CubicEase { EasingMode = EasingMode.EaseInOut },
+                    FillBehavior = FillBehavior.Stop
+                };
+                anim.Completed += (_, __) => brush.Color = target; // persist final color
+                brush.BeginAnimation(SolidColorBrush.ColorProperty, anim);
+            }
+            else
+            {
+                Log($"  Cannot animate '{key}': not found or not SolidColorBrush");
+            }
         }
 
         if (isDark)
         {
-            SetColor("BgCard", "#2d3748");     // Darker card
-            SetColor("ControlBg", "#4a5568");  // Dark inputs
-            SetColor("TextDark", "#f7fafc");   // White text
-            SetColor("TextLight", "#cbd5e0");  // Light grey text
-            SetColor("WindowBg", "#1a202c");   // Darkest background
-            SetColor("InputBg", "#4a5568");    // Input background
-            SetColor("InputBorder", "#718096");// Input border
+            AnimateColor("BgCard", "#2d3748");
+            AnimateColor("ControlBg", "#4a5568");
+            AnimateColor("TextDark", "#f7fafc");
+            AnimateColor("TextLight", "#cbd5e0");
+            AnimateColor("WindowBg", "#1a202c");
+            AnimateColor("InputBg", "#4a5568");
+            AnimateColor("InputBorder", "#718096");
+            AnimateColor("NavTabForeground", "#e2e8f0");
+            AnimateColor("DangerBg", "#4b1b1b");
+            AnimateColor("DangerBgHover", "#5a2525");
+            AnimateColor("DangerText", "#fca5a5");
         }
         else
         {
-            SetColor("BgCard", "#FFFFFF");
-            SetColor("ControlBg", "#e5e7eb");
-            SetColor("TextDark", "#4a5568");
-            SetColor("TextLight", "#9ca3af");
-            SetColor("WindowBg", "#FAFAFA");
-            SetColor("InputBg", "#FFFFFF");
-            SetColor("InputBorder", "#e5e7eb");
+            AnimateColor("BgCard", "#FFFFFF");
+            AnimateColor("ControlBg", "#e5e7eb");
+            AnimateColor("TextDark", "#4a5568");
+            AnimateColor("TextLight", "#9ca3af");
+            AnimateColor("WindowBg", "#FAFAFA");
+            AnimateColor("InputBg", "#FFFFFF");
+            AnimateColor("InputBorder", "#e5e7eb");
+            AnimateColor("NavTabForeground", "#757575");
+            AnimateColor("DangerBg", "#FFEEEE");
+            AnimateColor("DangerBgHover", "#FFDDDD");
+            AnimateColor("DangerText", "#EF4444");
         }
     }
 
@@ -224,6 +302,11 @@ public partial class MainWindow : Window, INotifyPropertyChanged
     private void RemoveLamp_Click(object sender, RoutedEventArgs e) {
         if (sender is FrameworkElement fe && fe.DataContext is WizLamp lamp)
             Lamps.Remove(lamp);
+    }
+
+    private void Close_Click(object sender, RoutedEventArgs e)
+    {
+        Close();
     }
 }
 

@@ -26,6 +26,12 @@
         <SolidColorBrush x:Key="WindowBg" Color="#FAFAFA"/>
         <SolidColorBrush x:Key="InputBg" Color="#FFFFFF"/>
         <SolidColorBrush x:Key="InputBorder" Color="#e5e7eb"/>
+        <SolidColorBrush x:Key="NavTabForeground" Color="#757575"/>
+        <SolidColorBrush x:Key="DangerBg" Color="#FFEEEE"/>
+        <SolidColorBrush x:Key="DangerBgHover" Color="#FFDDDD"/>
+        <SolidColorBrush x:Key="DangerText" Color="#EF4444"/>
+        <SolidColorBrush x:Key="AccentPrimary" Color="#667eea"/>
+        <SolidColorBrush x:Key="AccentPrimaryHover" Color="#5568d3"/>
 
         <BooleanToVisibilityConverter x:Key="BoolToVis"/>
 
@@ -37,7 +43,7 @@
         <!-- Tab Radio Style -->
         <Style x:Key="NavTabStyle" TargetType="RadioButton">
             <Setter Property="Background" Value="Transparent"/>
-            <Setter Property="Foreground" Value="#757575"/>
+            <Setter Property="Foreground" Value="{DynamicResource NavTabForeground}"/>
             <Setter Property="Padding" Value="10"/>
             <Setter Property="Margin" Value="0,0,10,0"/>
             <Setter Property="BorderThickness" Value="0,0,0,2"/>
@@ -53,11 +59,11 @@
                         </Border>
                         <ControlTemplate.Triggers>
                             <Trigger Property="IsChecked" Value="True">
-                                <Setter Property="Foreground" Value="#667eea"/>
-                                <Setter Property="BorderBrush" Value="#667eea"/>
+                                <Setter Property="Foreground" Value="{DynamicResource AccentPrimary}"/>
+                                <Setter Property="BorderBrush" Value="{DynamicResource AccentPrimary}"/>
                             </Trigger>
                             <Trigger Property="IsMouseOver" Value="True">
-                                <Setter Property="Foreground" Value="#667eea"/>
+                                <Setter Property="Foreground" Value="{DynamicResource AccentPrimary}"/>
                             </Trigger>
                         </ControlTemplate.Triggers>
                     </ControlTemplate>
@@ -150,7 +156,7 @@
 
         <!-- Button Style (Add) -->
         <Style x:Key="NeuroParamBtn" TargetType="Button">
-            <Setter Property="Background" Value="#667eea"/>
+            <Setter Property="Background" Value="{DynamicResource AccentPrimary}"/>
             <Setter Property="Foreground" Value="White"/>
             <Setter Property="FontWeight" Value="Medium"/>
             <Setter Property="Padding" Value="24,14"/>
@@ -164,7 +170,7 @@
                         </Border>
                         <ControlTemplate.Triggers>
                             <Trigger Property="IsMouseOver" Value="True">
-                                <Setter Property="Background" Value="#5568d3"/>
+                                <Setter Property="Background" Value="{DynamicResource AccentPrimaryHover}"/>
                             </Trigger>
                             <Trigger Property="IsPressed" Value="True">
                                 <Setter Property="RenderTransform">
@@ -206,8 +212,8 @@
 
         <!-- Remove Button Style -->
         <Style x:Key="RemoveBtn" TargetType="Button">
-            <Setter Property="Background" Value="#FFEEEE"/>
-            <Setter Property="Foreground" Value="#EF4444"/>
+            <Setter Property="Background" Value="{DynamicResource DangerBg}"/>
+            <Setter Property="Foreground" Value="{DynamicResource DangerText}"/>
             <Setter Property="FontSize" Value="18"/>
             <Setter Property="Width" Value="36"/>
             <Setter Property="Height" Value="36"/>
@@ -221,7 +227,7 @@
                         </Border>
                         <ControlTemplate.Triggers>
                             <Trigger Property="IsMouseOver" Value="True">
-                                <Setter Property="Background" Value="#FFDDDD"/>
+                                <Setter Property="Background" Value="{DynamicResource DangerBgHover}"/>
                             </Trigger>
                         </ControlTemplate.Triggers>
                     </ControlTemplate>
@@ -252,9 +258,8 @@
                         <TextBlock Text="Smart Lighting Control" FontSize="11" Foreground="{DynamicResource TextLight}" Margin="0,2,0,0"/>
                     </StackPanel>
 
-                    <!-- Main Toggle Button -->
-                    <CheckBox Grid.Column="1" Style="{StaticResource HeaderToggleBtn}" 
-                              IsChecked="{Binding IsMasterOn}"/>
+                    <!-- Close Button -->
+                    <Button Grid.Column="1" Content="×" FontSize="20" FontWeight="Bold" Foreground="{DynamicResource TextLight}" Background="Transparent" BorderThickness="0" VerticalAlignment="Top" Margin="0,-5,0,0" Click="Close_Click"/>
                 </Grid>
 
                 <!-- Tabs -->
@@ -270,7 +275,14 @@
                         <!-- Master Control -->
                         <Border Background="{DynamicResource BgCard}" CornerRadius="2" Padding="16" Margin="0,0,0,16" Effect="{StaticResource CardShadow}">
                             <StackPanel>
-                                <TextBlock Text="All Lamps" FontSize="13" FontWeight="SemiBold" Foreground="{DynamicResource TextDark}" Margin="0,0,0,8"/>
+                                <Grid Margin="0,0,0,8">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="All Lamps" FontSize="13" FontWeight="SemiBold" Foreground="{DynamicResource TextDark}" VerticalAlignment="Center"/>
+                                    <CheckBox Grid.Column="1" Style="{StaticResource HeaderToggleBtn}" IsChecked="{Binding IsMasterOn}"/>
+                                </Grid>
                                 <TextBlock Text="Brightness - All" FontSize="11" Foreground="{DynamicResource TextLight}" Margin="0,0,0,6"/>
                                 <Slider Style="{StaticResource ModernSlider}" Minimum="10" Maximum="100" Value="75" ValueChanged="GlobalDim_Changed"/>
                             </StackPanel>
@@ -344,18 +356,11 @@
                                                     <Grid Margin="0,0,0,8">
                                                         <Grid.ColumnDefinitions>
                                                             <ColumnDefinition Width="*"/>
-                                                            <ColumnDefinition Width="Auto"/>
                                                         </Grid.ColumnDefinitions>
                                                         <TextBlock Grid.Column="0" Text="{Binding Name}" FontSize="13" FontWeight="Medium" Foreground="{DynamicResource TextDark}" 
                                                                    VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Margin="0,0,8,0"/>
-                                                        <CheckBox Grid.Column="1" HorizontalAlignment="Right" Style="{StaticResource ToggleSwitchStyle}" IsChecked="{Binding IsOn, Mode=TwoWay}"
-                                                                  Checked="PowerOn_Click" Unchecked="PowerOff_Click"/>
                                                     </Grid>
                                                     <TextBlock Text="{Binding Ip}" FontSize="10" Foreground="{DynamicResource TextLight}" Margin="0,0,0,8"/>
-                                                    
-                                                    <TextBlock Text="Brightness" FontSize="11" Foreground="{DynamicResource TextLight}" Margin="0,0,0,6"/>
-                                                    <Slider Style="{StaticResource ModernSlider}" Minimum="10" Maximum="100" Value="80" 
-                                                            ValueChanged="Dimming_Changed"/>
                                                 </StackPanel>
                                                 <Button Grid.Column="1" Style="{StaticResource RemoveBtn}" Click="RemoveLamp_Click"/>
                                             </Grid>
