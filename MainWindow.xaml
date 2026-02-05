@@ -5,8 +5,10 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:WizControl"
         mc:Ignorable="d"
-        Title="WiZ Lamp Controller" Height="800" Width="680" 
-        Background="{DynamicResource WindowBg}" FontFamily="Segoe UI"
+        Title="WiZ Lamp Controller" Height="800" Width="680"
+        WindowStyle="None" AllowsTransparency="True" Background="Transparent"
+        MouseLeftButtonDown="Window_MouseLeftButtonDown"
+        FontFamily="Segoe UI"
         UseLayoutRounding="True"
         TextOptions.TextFormattingMode="Display"
         RenderOptions.BitmapScalingMode="HighQuality">
