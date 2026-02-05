@@ -500,3 +500,186 @@
 00:23:47   Animating 'DangerBg' from #FF4B1B1B to #FFFFEEEE
 00:23:47   Animating 'DangerBgHover' from #FF5A2525 to #FFFFDDDD
 00:23:47   Animating 'DangerText' from #FFFCA5A5 to #FFEF4444
+00:25:03 IsDarkMode changed to True
+00:25:03 ApplyTheme called: isDark=True
+00:25:03   Animating 'BgCard' from #FFFFFFFF to #FF2D3748
+00:25:03   Animating 'ControlBg' from #FFE5E7EB to #FF4A5568
+00:25:03   Animating 'TextDark' from #FF4A5568 to #FFF7FAFC
+00:25:03   Animating 'TextLight' from #FF9CA3AF to #FFCBD5E0
+00:25:03   Animating 'WindowBg' from #FFFAFAFA to #FF1A202C
+00:25:03   Animating 'InputBg' from #FFFFFFFF to #FF4A5568
+00:25:03   Animating 'InputBorder' from #FFE5E7EB to #FF718096
+00:25:03   Animating 'NavTabForeground' from #FF757575 to #FFE2E8F0
+00:25:03   Animating 'DangerBg' from #FFFFEEEE to #FF4B1B1B
+00:25:03   Animating 'DangerBgHover' from #FFFFDDDD to #FF5A2525
+00:25:03   Animating 'DangerText' from #FFEF4444 to #FFFCA5A5
+00:25:05 IsDarkMode changed to False
+00:25:05 ApplyTheme called: isDark=False
+00:25:05   Animating 'BgCard' from #FF2D3748 to #FFFFFFFF
+00:25:05   Animating 'ControlBg' from #FF4A5568 to #FFE5E7EB
+00:25:05   Animating 'TextDark' from #FFF7FAFC to #FF4A5568
+00:25:05   Animating 'TextLight' from #FFCBD5E0 to #FF9CA3AF
+00:25:05   Animating 'WindowBg' from #FF1A202C to #FFFAFAFA
+00:25:05   Animating 'InputBg' from #FF4A5568 to #FFFFFFFF
+00:25:05   Animating 'InputBorder' from #FF718096 to #FFE5E7EB
+00:25:05   Animating 'NavTabForeground' from #FFE2E8F0 to #FF757575
+00:25:05   Animating 'DangerBg' from #FF4B1B1B to #FFFFEEEE
+00:25:05   Animating 'DangerBgHover' from #FF5A2525 to #FFFFDDDD
+00:25:05   Animating 'DangerText' from #FFFCA5A5 to #FFEF4444
+00:25:05 IsDarkMode changed to True
+00:25:05 ApplyTheme called: isDark=True
+00:25:05   Animating 'BgCard' from #FFFFFFFF to #FF2D3748
+00:25:05   Animating 'ControlBg' from #FFE5E7EB to #FF4A5568
+00:25:05   Animating 'TextDark' from #FF4A5568 to #FFF7FAFC
+00:25:05   Animating 'TextLight' from #FF9CA3AF to #FFCBD5E0
+00:25:05   Animating 'WindowBg' from #FFFAFAFA to #FF1A202C
+00:25:05   Animating 'InputBg' from #FFFFFFFF to #FF4A5568
+00:25:05   Animating 'InputBorder' from #FFE5E7EB to #FF718096
+00:25:05   Animating 'NavTabForeground' from #FF757575 to #FFE2E8F0
+00:25:05   Animating 'DangerBg' from #FFFFEEEE to #FF4B1B1B
+00:25:05   Animating 'DangerBgHover' from #FFFFDDDD to #FF5A2525
+00:25:05   Animating 'DangerText' from #FFEF4444 to #FFFCA5A5
+00:27:24 IsDarkMode changed to True
+00:27:24 ApplyTheme called: isDark=True
+00:27:24   Key 'BgCard': Type=SolidColorBrush, IsFrozen=False
+00:27:24   Key 'ControlBg': Type=SolidColorBrush, IsFrozen=False
+00:27:24   Key 'TextDark': Type=SolidColorBrush, IsFrozen=False
+00:27:24   Key 'TextLight': Type=SolidColorBrush, IsFrozen=False
+00:27:24   Key 'WindowBg': Type=SolidColorBrush, IsFrozen=False
+00:27:24   Key 'InputBg': Type=SolidColorBrush, IsFrozen=False
+00:27:24   Key 'InputBorder': Type=SolidColorBrush, IsFrozen=False
+00:27:24   Key 'NavTabForeground': Type=SolidColorBrush, IsFrozen=False
+00:27:24   Key 'DangerBg': Type=SolidColorBrush, IsFrozen=False
+00:27:24   Key 'DangerBgHover': Type=SolidColorBrush, IsFrozen=False
+00:27:24   Key 'DangerText': Type=SolidColorBrush, IsFrozen=False
+00:27:24   Animating 'BgCard' from #FFFFFFFF to #FF2D3748
+00:27:24   Animating 'ControlBg' from #FFE5E7EB to #FF4A5568
+00:27:24   Animating 'TextDark' from #FF4A5568 to #FFF7FAFC
+00:27:24   Animating 'TextLight' from #FF9CA3AF to #FFCBD5E0
+00:27:24   Animating 'WindowBg' from #FFFAFAFA to #FF1A202C
+00:27:24   Animating 'InputBg' from #FFFFFFFF to #FF4A5568
+00:27:24   Animating 'InputBorder' from #FFE5E7EB to #FF718096
+00:27:24   Animating 'NavTabForeground' from #FF757575 to #FFE2E8F0
+00:27:24   Animating 'DangerBg' from #FFFFEEEE to #FF4B1B1B
+00:27:24   Animating 'DangerBgHover' from #FFFFDDDD to #FF5A2525
+00:27:24   Animating 'DangerText' from #FFEF4444 to #FFFCA5A5
+00:27:24 ApplyTheme called: isDark=True
+00:27:24   Animating 'BgCard' from #FFFFFFFF to #FF2D3748
+00:27:24   Animating 'ControlBg' from #FFE5E7EB to #FF4A5568
+00:27:24   Animating 'TextDark' from #FF4A5568 to #FFF7FAFC
+00:27:24   Animating 'TextLight' from #FF9CA3AF to #FFCBD5E0
+00:27:24   Animating 'WindowBg' from #FFFAFAFA to #FF1A202C
+00:27:24   Animating 'InputBg' from #FFFFFFFF to #FF4A5568
+00:27:24   Animating 'InputBorder' from #FFE5E7EB to #FF718096
+00:27:24   Animating 'NavTabForeground' from #FF757575 to #FFE2E8F0
+00:27:24   Animating 'DangerBg' from #FFFFEEEE to #FF4B1B1B
+00:27:24   Animating 'DangerBgHover' from #FFFFDDDD to #FF5A2525
+00:27:24   Animating 'DangerText' from #FFEF4444 to #FFFCA5A5
+00:28:53 IsDarkMode changed to True
+00:28:53 ApplyTheme called: isDark=True
+00:28:53   Key 'BgCard': Type=SolidColorBrush, IsFrozen=False
+00:28:53   Key 'ControlBg': Type=SolidColorBrush, IsFrozen=False
+00:28:53   Key 'TextDark': Type=SolidColorBrush, IsFrozen=False
+00:28:53   Key 'TextLight': Type=SolidColorBrush, IsFrozen=False
+00:28:53   Key 'WindowBg': Type=SolidColorBrush, IsFrozen=False
+00:28:54   Key 'InputBg': Type=SolidColorBrush, IsFrozen=False
+00:28:54   Key 'InputBorder': Type=SolidColorBrush, IsFrozen=False
+00:28:54   Key 'NavTabForeground': Type=SolidColorBrush, IsFrozen=False
+00:28:54   Key 'DangerBg': Type=SolidColorBrush, IsFrozen=False
+00:28:54   Key 'DangerBgHover': Type=SolidColorBrush, IsFrozen=False
+00:28:54   Key 'DangerText': Type=SolidColorBrush, IsFrozen=False
+00:28:54   Animating 'BgCard' from #FFFFFFFF to #FF2D3748
+00:28:54   Animating 'ControlBg' from #FFE5E7EB to #FF4A5568
+00:28:54   Animating 'TextDark' from #FF4A5568 to #FFF7FAFC
+00:28:54   Animating 'TextLight' from #FF9CA3AF to #FFCBD5E0
+00:28:54   Animating 'WindowBg' from #FFFAFAFA to #FF1A202C
+00:28:54   Animating 'InputBg' from #FFFFFFFF to #FF4A5568
+00:28:54   Animating 'InputBorder' from #FFE5E7EB to #FF718096
+00:28:54   Animating 'NavTabForeground' from #FF757575 to #FFE2E8F0
+00:28:54   Animating 'DangerBg' from #FFFFEEEE to #FF4B1B1B
+00:28:54   Animating 'DangerBgHover' from #FFFFDDDD to #FF5A2525
+00:28:54   Animating 'DangerText' from #FFEF4444 to #FFFCA5A5
+00:28:54 ApplyTheme called: isDark=True
+00:28:54   Animating 'BgCard' from #FFFFFFFF to #FF2D3748
+00:28:54   Animating 'ControlBg' from #FFE5E7EB to #FF4A5568
+00:28:54   Animating 'TextDark' from #FF4A5568 to #FFF7FAFC
+00:28:54   Animating 'TextLight' from #FF9CA3AF to #FFCBD5E0
+00:28:54   Animating 'WindowBg' from #FFFAFAFA to #FF1A202C
+00:28:54   Animating 'InputBg' from #FFFFFFFF to #FF4A5568
+00:28:54   Animating 'InputBorder' from #FFE5E7EB to #FF718096
+00:28:54   Animating 'NavTabForeground' from #FF757575 to #FFE2E8F0
+00:28:54   Animating 'DangerBg' from #FFFFEEEE to #FF4B1B1B
+00:28:54   Animating 'DangerBgHover' from #FFFFDDDD to #FF5A2525
+00:28:54   Animating 'DangerText' from #FFEF4444 to #FFFCA5A5
+00:31:03 IsDarkMode changed to True
+00:31:03 ApplyTheme called: isDark=True
+00:31:03   Key 'BgCard': Type=SolidColorBrush, IsFrozen=False
+00:31:03   Key 'ControlBg': Type=SolidColorBrush, IsFrozen=False
+00:31:03   Key 'TextDark': Type=SolidColorBrush, IsFrozen=False
+00:31:03   Key 'TextLight': Type=SolidColorBrush, IsFrozen=False
+00:31:03   Key 'WindowBg': Type=SolidColorBrush, IsFrozen=False
+00:31:03   Key 'InputBg': Type=SolidColorBrush, IsFrozen=False
+00:31:03   Key 'InputBorder': Type=SolidColorBrush, IsFrozen=False
+00:31:03   Key 'NavTabForeground': Type=SolidColorBrush, IsFrozen=False
+00:31:03   Key 'DangerBg': Type=SolidColorBrush, IsFrozen=False
+00:31:03   Key 'DangerBgHover': Type=SolidColorBrush, IsFrozen=False
+00:31:03   Key 'DangerText': Type=SolidColorBrush, IsFrozen=False
+00:31:03   Animating 'BgCard' from #FFFFFFFF to #FF2D3748
+00:31:03   Animating 'ControlBg' from #FFE5E7EB to #FF4A5568
+00:31:03   Animating 'TextDark' from #FF4A5568 to #FFF7FAFC
+00:31:03   Animating 'TextLight' from #FF9CA3AF to #FFCBD5E0
+00:31:03   Animating 'WindowBg' from #FFFAFAFA to #FF1A202C
+00:31:03   Animating 'InputBg' from #FFFFFFFF to #FF4A5568
+00:31:03   Animating 'InputBorder' from #FFE5E7EB to #FF718096
+00:31:03   Animating 'NavTabForeground' from #FF757575 to #FFE2E8F0
+00:31:03   Animating 'DangerBg' from #FFFFEEEE to #FF4B1B1B
+00:31:03   Animating 'DangerBgHover' from #FFFFDDDD to #FF5A2525
+00:31:03   Animating 'DangerText' from #FFEF4444 to #FFFCA5A5
+00:31:03 ApplyTheme called: isDark=True
+00:31:03   Animating 'BgCard' from #FFFFFFFF to #FF2D3748
+00:31:03   Animating 'ControlBg' from #FFE5E7EB to #FF4A5568
+00:31:03   Animating 'TextDark' from #FF4A5568 to #FFF7FAFC
+00:31:03   Animating 'TextLight' from #FF9CA3AF to #FFCBD5E0
+00:31:03   Animating 'WindowBg' from #FFFAFAFA to #FF1A202C
+00:31:03   Animating 'InputBg' from #FFFFFFFF to #FF4A5568
+00:31:03   Animating 'InputBorder' from #FFE5E7EB to #FF718096
+00:31:03   Animating 'NavTabForeground' from #FF757575 to #FFE2E8F0
+00:31:03   Animating 'DangerBg' from #FFFFEEEE to #FF4B1B1B
+00:31:03   Animating 'DangerBgHover' from #FFFFDDDD to #FF5A2525
+00:31:03   Animating 'DangerText' from #FFEF4444 to #FFFCA5A5
+00:34:16 IsDarkMode changed to True
+00:34:16 ApplyTheme called: isDark=True
+00:34:16   Key 'BgCard': Type=SolidColorBrush, IsFrozen=False
+00:34:16   Key 'ControlBg': Type=SolidColorBrush, IsFrozen=False
+00:34:16   Key 'TextDark': Type=SolidColorBrush, IsFrozen=False
+00:34:16   Key 'TextLight': Type=SolidColorBrush, IsFrozen=False
+00:34:16   Key 'WindowBg': Type=SolidColorBrush, IsFrozen=False
+00:34:16   Key 'InputBg': Type=SolidColorBrush, IsFrozen=False
+00:34:16   Key 'InputBorder': Type=SolidColorBrush, IsFrozen=False
+00:34:16   Key 'NavTabForeground': Type=SolidColorBrush, IsFrozen=False
+00:34:16   Key 'DangerBg': Type=SolidColorBrush, IsFrozen=False
+00:34:16   Key 'DangerBgHover': Type=SolidColorBrush, IsFrozen=False
+00:34:16   Key 'DangerText': Type=SolidColorBrush, IsFrozen=False
+00:34:16   Animating 'BgCard' from #FFFFFFFF to #FF2D3748
+00:34:16   Animating 'ControlBg' from #FFE5E7EB to #FF4A5568
+00:34:16   Animating 'TextDark' from #FF4A5568 to #FFF7FAFC
+00:34:16   Animating 'TextLight' from #FF9CA3AF to #FFCBD5E0
+00:34:16   Animating 'WindowBg' from #FFFAFAFA to #FF1A202C
+00:34:16   Animating 'InputBg' from #FFFFFFFF to #FF4A5568
+00:34:16   Animating 'InputBorder' from #FFE5E7EB to #FF718096
+00:34:16   Animating 'NavTabForeground' from #FF757575 to #FFE2E8F0
+00:34:16   Animating 'DangerBg' from #FFFFEEEE to #FF4B1B1B
+00:34:16   Animating 'DangerBgHover' from #FFFFDDDD to #FF5A2525
+00:34:16   Animating 'DangerText' from #FFEF4444 to #FFFCA5A5
+00:34:16 ApplyTheme called: isDark=True
+00:34:16   Animating 'BgCard' from #FFFFFFFF to #FF2D3748
+00:34:16   Animating 'ControlBg' from #FFE5E7EB to #FF4A5568
+00:34:16   Animating 'TextDark' from #FF4A5568 to #FFF7FAFC
+00:34:16   Animating 'TextLight' from #FF9CA3AF to #FFCBD5E0
+00:34:16   Animating 'WindowBg' from #FFFAFAFA to #FF1A202C
+00:34:16   Animating 'InputBg' from #FFFFFFFF to #FF4A5568
+00:34:16   Animating 'InputBorder' from #FFE5E7EB to #FF718096
+00:34:16   Animating 'NavTabForeground' from #FF757575 to #FFE2E8F0
+00:34:16   Animating 'DangerBg' from #FFFFEEEE to #FF4B1B1B
+00:34:16   Animating 'DangerBgHover' from #FFFFDDDD to #FF5A2525
+00:34:16   Animating 'DangerText' from #FFEF4444 to #FFFCA5A5
