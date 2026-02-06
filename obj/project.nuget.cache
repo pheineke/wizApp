@@ -1,8 +1,16 @@
 {
   "version": 2,
-  "dgSpecHash": "xr1OMatenRc=",
+  "dgSpecHash": "j/He0kWn0KY=",
   "success": true,
   "projectFilePath": "D:\\GitRepos\\wizApp\\wizApp.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\dreamer\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.23\\microsoft.net.illink.tasks.8.0.23.nupkg.sha512",
+    "C:\\Users\\dreamer\\.nuget\\packages\\microsoft.netcore.app.runtime.win-arm64\\8.0.23\\microsoft.netcore.app.runtime.win-arm64.8.0.23.nupkg.sha512",
+    "C:\\Users\\dreamer\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\8.0.23\\microsoft.netcore.app.runtime.win-x64.8.0.23.nupkg.sha512",
+    "C:\\Users\\dreamer\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-arm64\\8.0.23\\microsoft.windowsdesktop.app.runtime.win-arm64.8.0.23.nupkg.sha512",
+    "C:\\Users\\dreamer\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\8.0.23\\microsoft.windowsdesktop.app.runtime.win-x64.8.0.23.nupkg.sha512",
+    "C:\\Users\\dreamer\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-arm64\\8.0.23\\microsoft.aspnetcore.app.runtime.win-arm64.8.0.23.nupkg.sha512",
+    "C:\\Users\\dreamer\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\8.0.23\\microsoft.aspnetcore.app.runtime.win-x64.8.0.23.nupkg.sha512"
+  ],
   "logs": []
 }
