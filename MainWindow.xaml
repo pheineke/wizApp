@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:WizControl"
         mc:Ignorable="d"
-        Title="WiZ Lamp Controller" Height="800" Width="680"
+        Title="WiZ Lamp Controller" Height="800" Width="680" Icon="pack://application:,,,/icon.ico"
         WindowStyle="None" AllowsTransparency="True" Background="Transparent"
         MouseLeftButtonDown="Window_MouseLeftButtonDown"
         FontFamily="Segoe UI"
@@ -189,7 +189,7 @@
 
         <!-- Input Style -->
         <Style x:Key="ModernInput" TargetType="TextBox">
-            <Setter Property="Padding" Value="18,14"/>
+            <Setter Property="Padding" Value="12,7"/>
             <Setter Property="BorderThickness" Value="1"/>
             <Setter Property="BorderBrush" Value="{DynamicResource InputBorder}"/>
             <Setter Property="Background" Value="{DynamicResource InputBg}"/>
@@ -311,7 +311,7 @@
                     </StackPanel>
 
                     <!-- Close Button -->
-                    <Button Grid.Column="1" Content="×" FontSize="20" FontWeight="Bold" Foreground="{DynamicResource TextLight}" Background="Transparent" BorderThickness="0" VerticalAlignment="Top" Margin="0,-5,0,0" Click="Close_Click"/>
+                    <Button Grid.Column="1" Content="×" FontSize="20" FontWeight="Bold" Foreground="{DynamicResource TextLight}" Background="Transparent" BorderThickness="0" Width="36" Height="36" Padding="0" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" VerticalAlignment="Top" Margin="0,-5,0,0" Click="Close_Click"/>
                 </Grid>
 
                 <!-- Tabs -->
